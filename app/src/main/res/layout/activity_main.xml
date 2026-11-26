@@ -1,60 +1,65 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     android:background="@color/black"
     android:padding="32dp">
 
-    <!-- Top Bar: Clock & Settings Button -->
-    <RelativeLayout
+    <!-- Header: Clock & Date & Settings Button -->
+    <LinearLayout
+        android:id="@+id/headerLayout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
         android:layout_marginBottom="24dp">
 
         <LinearLayout
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_weight="1"
             android:orientation="vertical">
 
-            <TextClock
-                android:id="@+id/textClock"
+            <TextView
+                android:id="@+id/tvClock"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:format12Hour="hh:mm a"
-                android:format24Hour="HH:mm"
+                android:text="00:00"
                 android:textSize="48sp"
                 android:textColor="@color/white"
                 android:textStyle="bold" />
 
             <TextView
-                android:id="@+id/textDate"
+                android:id="@+id/tvDate"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:text="Poniedziałek, 1 stycznia"
                 android:textSize="18sp"
-                android:textColor="@color/accent" />
+                android:textColor="@color/orange" />
         </LinearLayout>
 
         <Button
             android:id="@+id/btnSettings"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_alignParentEnd="true"
-            android:layout_centerVertical="true"
-            android:background="@drawable/card_background"
             android:text="Ustawienia"
             android:textColor="@color/white"
+            android:backgroundTint="@color/card_bg"
             android:focusable="true"
-            android:paddingHorizontal="24dp"
-            android:paddingVertical="12dp"/>
-    </RelativeLayout>
+            android:stateListAnimator="@null" />
+    </LinearLayout>
 
     <!-- Apps Grid -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recyclerViewApps"
+    <GridView
+        android:id="@+id/gridViewApps"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:focusable="true"
-        android:descendantFocusability="afterDescendants" />
+        android:layout_below="@id/headerLayout"
+        android:numColumns="4"
+        android:horizontalSpacing="16dp"
+        android:verticalSpacing="16dp"
+        android:stretchMode="columnWidth"
+        android:gravity="center"
+        android:focusable="true" />
 
-</LinearLayout>
+</RelativeLayout>

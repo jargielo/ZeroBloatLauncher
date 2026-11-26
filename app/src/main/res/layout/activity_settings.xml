@@ -9,40 +9,18 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Ustawienia ZeroBloatLauncher"
+        android:text="Zarządzaj aplikacjami"
         android:textSize="28sp"
-        android:textColor="@color/accent"
+        android:textColor="@color/orange"
         android:textStyle="bold"
-        android:layout_marginBottom="24dp" />
+        android:layout_marginBottom="16dp" />
 
-    <TextView
-        android:id="@+id/txtSysInfo"
+    <ListView
+        android:id="@+id/listViewAllApps"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Informacje o systemie..."
-        android:textSize="16sp"
-        android:textColor="@color/white"
-        android:background="@drawable/card_background"
-        android:padding="16dp"
-        android:layout_marginBottom="24dp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        text="Zarządzaj ukrytymi aplikacjami / ulubionymi za pomocą przytrzymania OK na ekranie głównym."
-        android:textSize="14sp"
-        android:textColor="@color/gray" />
-
-    <Button
-        android:id="@+id/btnBack"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:background="@drawable/card_background"
-        android:text="Wróć"
-        android:textColor="@color/white"
-        android:focusable="true"
-        android:paddingHorizontal="24dp"
-        android:paddingVertical="12dp"/>
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/card_bg"
+        android:dividerHeight="8dp" />
 
 </LinearLayout>

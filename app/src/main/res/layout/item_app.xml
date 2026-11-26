@@ -1,34 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/cardLayout"
     android:layout_width="160dp"
-    android:layout_height="160dp"
+    android:layout_height="120dp"
     android:orientation="vertical"
     android:gravity="center"
     android:background="@drawable/card_background"
     android:focusable="true"
     android:clickable="true"
-    android:layout_margin="12dp"
-    android:padding="16dp">
+    android:padding="12dp">
 
     <ImageView
-        android:id="@+id/imgAppIcon"
-        android:layout_width="72dp"
-        android:layout_height="72dp"
-        android:layout_marginBottom="12dp"
-        android:focusable="false"
-        android:duplicateParentState="true" />
+        android:id="@+id/ivAppIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="8dp"
+        android:scaleType="fitCenter" />
 
     <TextView
-        android:id="@+id/txtAppName"
+        android:id="@+id/tvAppName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textSize="14sp"
+        android:text="Aplikacja"
         android:textColor="@color/white"
-        android:gravity="center"
+        android:textSize="14sp`"
         android:maxLines="2"
         android:ellipsize="end"
-        android:focusable="false"
-        android:duplicateParentState="true" />
-
+        android:gravity="center" />
 </LinearLayout>

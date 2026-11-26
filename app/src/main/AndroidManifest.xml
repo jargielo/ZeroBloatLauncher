@@ -1,5 +1,5 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.zerobloat.launcher">
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
     <uses-feature android:name="android.software.leanback" android:required="false" />
@@ -8,20 +8,19 @@
     <application
         android:allowBackup="true"
         android:icon="@drawable/ic_launcher"
-        android:label="ZeroBloatLauncher"
+        android:label="ZeroBloat Launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
         android:theme="@style/Theme.ZeroBloatLauncher">
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:banner="@drawable/ic_launcher"
-            android:screenOrientation="unspecified">
+            android:banner="@drawable/ic_launcher">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
                 <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
-                <category android:name="android.intent.category.HOME" />
-                <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
 
@@ -31,4 +30,5 @@
             android:theme="@style/Theme.ZeroBloatLauncher" />
 
     </application>
+
 </manifest>
