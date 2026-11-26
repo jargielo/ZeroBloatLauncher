@@ -22,7 +22,7 @@
         android:layout_height="wrap_content"
         android:text="Aplikacja"
         android:textColor="@color/white"
-        android:textSize="14sp`"
+        android:textSize="14sp"
         android:maxLines="2"
         android:ellipsize="end"
         android:gravity="center" />
