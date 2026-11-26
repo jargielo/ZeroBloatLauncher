@@ -15,7 +15,7 @@
         android:id="@+id/imgAppIcon"
         android:layout_width="72dp"
         android:layout_height="72dp"
-        android:layout_marginBottom="12dl"
+        android:layout_marginBottom="12dp"
         android:focusable="false"
         android:duplicateParentState="true" />
 
